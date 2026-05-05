@@ -1,0 +1,653 @@
+html {
+  scroll-behavior: smooth;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --color-primary: #ff7043;
+  --color-secondary: #319cb2;
+  --color-dark: #333333;
+  --color-light: #f9f9f9;
+  --color-white: #ffffff;
+  --font-main: "Roboto", sans-serif;
+}
+
+body {
+  font-family: var(--font-main);
+  color: var(--color-dark);
+  line-height: 1.6; /* Mejora la legibilidad del texto */
+}
+
+/* ===================== NAVBAR ===================== */
+.nav-bar {
+  background-color: var(--color-white);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 30px; /* Respiro interno */
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1); /* Sombra sutil que separa del contenido */
+  position: sticky; /* Se queda fijo arriba al hacer scroll */
+  top: 0;
+  z-index: 100;
+}
+
+.nav-bar__logo {
+  width: 150px;
+  object-fit: contain;
+  cursor: pointer;
+}
+
+.nav-bar__list {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.cta-btn {
+  background-color: var(--color-primary);
+  color: var(--color-light);
+  border: none;
+  padding: 10px 15px;
+  border-radius: 15px;
+  cursor: pointer;
+  transition:
+    color 0.3s ease,
+    background-color 0.3s ease;
+}
+
+.cta-btn:hover {
+  background-color: #e65100; /* Naranja más oscuro */
+  color: var(--color-white);
+}
+
+a {
+  text-decoration: none;
+  color: var(--color-dark);
+  font-family: var(--font-main);
+  padding: 5px;
+  transition: color 0.3s ease;
+}
+
+a:hover {
+  color: var(--color-primary);
+}
+
+/* Checkbox hamburguesa (oculto) */
+.nav-bar__checkbox {
+  display: none;
+}
+
+/* Botón toggle hamburguesa */
+.nav-bar__toggle {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+  gap: 6px;
+}
+
+.nav-bar__toggle i {
+  font-size: 24px;
+  color: var(--color-dark);
+  transition: color 0.3s ease;
+}
+
+.nav-bar__toggle:hover i {
+  color: var(--color-primary);
+}
+
+/* Menú de navegación */
+.nav-bar__links {
+  display: flex;
+  width: auto;
+}
+
+/* ===================== HERO ===================== */
+.hero {
+  background-color: var(--color-light);
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  padding: 60px 40px;
+  min-height: 80vh; /* Ocupa casi toda la pantalla */
+}
+
+.hero__presentation {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 500px; /* Limita el ancho del texto */
+}
+
+.hero__presentation h1 {
+  color: var(--color-primary);
+  text-align: center;
+  font-size: 48px;
+  font-weight: 900;
+  line-height: 1.2;
+  margin-bottom: 15px;
+}
+
+.hero__presentation p {
+  color: #666;
+  margin: 10px 0 25px;
+  text-align: center;
+  font-size: 18px;
+}
+
+.hero__presentation button {
+  background-color: var(--color-secondary);
+  color: var(--color-white);
+  border: none;
+  padding: 14px 35px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  transition:
+    background-color 0.3s ease,
+    transform 0.2s ease;
+}
+
+.hero__presentation button:hover {
+  background-color: #267d8f;
+  transform: scale(1.05); /* Crece un poco al pasar el mouse */
+}
+
+.hero__img {
+  max-width: 450px;
+  width: 100%;
+  object-fit: contain;
+}
+
+/* ===================== SECCIONES GENERALES ===================== */
+/* Esto aplica a About, Products, Services y Contact */
+.about,
+.products,
+.services,
+.contact {
+  padding: 60px 40px;
+}
+
+/* Alternar fondos para separar visualmente las secciones */
+.about {
+  background-color: var(--color-white);
+}
+
+.products {
+  background-color: var(--color-light);
+}
+
+.services {
+  background-color: var(--color-white);
+}
+
+.contact {
+  background-color: var(--color-light);
+}
+
+/* ===================== TÍTULOS DE SECCIÓN ===================== */
+/* Todos los h2 dentro de secciones se ven igual */
+.about h2,
+.products__header h2,
+.services__header h2,
+.contact h2 {
+  font-size: 36px;
+  font-weight: 800;
+  color: var(--color-dark);
+  text-align: center;
+  margin-bottom: 10px;
+  text-transform: capitalize;
+}
+
+/* Subtítulo debajo del h2 */
+.about p,
+.products__header p,
+.services__header p,
+.contact header p {
+  font-size: 16px;
+  color: #888;
+  text-align: center;
+  margin-bottom: 30px;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* ===================== ABOUT ===================== */
+.about__header {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+/* ===================== PRODUCT CARDS ===================== */
+.products__list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  justify-content: center;
+  padding: 20px 0;
+}
+
+.product-card {
+  flex: 1 1 280px;
+  max-width: 300px;
+  background-color: var(--color-white);
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  padding: 20px;
+  text-align: center;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-5px); /* Sube un poco al pasar el mouse */
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.product-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+.product-card h3 {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--color-dark);
+  margin-bottom: 8px;
+}
+
+.product-card p {
+  font-size: 14px;
+  color: #777;
+  margin-bottom: 12px;
+  line-height: 1.5;
+}
+
+.product-card span {
+  display: block;
+  font-size: 20px;
+  font-weight: 800;
+  color: var(--color-primary);
+  margin-bottom: 15px;
+}
+
+.product-card button {
+  background-color: var(--color-secondary);
+  color: var(--color-white);
+  border: none;
+  padding: 10px 25px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  transition:
+    background-color 0.3s ease,
+    transform 0.2s ease;
+}
+
+.product-card button:hover {
+  background-color: #267d8f;
+  transform: scale(1.05);
+}
+
+/* ===================== SERVICE CARDS ===================== */
+.services__list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  justify-content: center;
+  padding: 20px 0;
+}
+
+.service-card {
+  flex: 1 1 280px;
+  max-width: 350px;
+  background-color: var(--color-light);
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  padding: 30px 20px;
+  text-align: center;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.service-icon {
+  font-size: 48px;
+  color: var(--color-primary);
+  margin-bottom: 15px;
+}
+
+.service-card h3 {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--color-dark);
+  margin-bottom: 10px;
+}
+
+.service-card p {
+  font-size: 14px;
+  color: #777;
+  margin-bottom: 20px;
+}
+
+/* ===================== CONTACTO ===================== */
+
+.contact__content {
+  display: flex;
+  gap: 30px;
+}
+.contact fieldset {
+  flex: 1;
+  border: 2px solid #ddd;
+  border-radius: 12px;
+  padding: 30px;
+  max-width: 600px;
+  margin: 0 auto 30px;
+}
+
+.contact legend {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--color-primary);
+  padding: 0 10px;
+}
+
+.contact form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.contact label {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--color-dark);
+}
+
+.contact input,
+.contact textarea {
+  width: 100%;
+  padding: 12px 15px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-family: var(--font-main);
+  font-size: 14px;
+  transition: border-color 0.3s ease;
+}
+
+.contact input:focus,
+.contact textarea:focus {
+  outline: none;
+  border-color: var(--color-primary);
+}
+
+.contact textarea {
+  min-height: 120px;
+  resize: vertical; /* Solo permite cambiar alto, no ancho */
+}
+
+.contact button[type="submit"] {
+  background-color: var(--color-primary);
+  color: var(--color-white);
+  border: none;
+  padding: 14px;
+  border-radius: 25px;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  transition:
+    background-color 0.3s ease,
+    transform 0.2s ease;
+}
+
+.contact button[type="submit"]:hover {
+  background-color: #e65100;
+  transform: scale(1.02);
+}
+
+/* ===================== MAPA ===================== */
+.contact__map {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.contact__map iframe {
+  width: 500px;
+  height: 500px;
+  border-radius: 12px;
+  border: none;
+}
+
+/* ===================== FOOTER ===================== */
+footer {
+  background-color: var(--color-dark);
+  color: var(--color-light);
+  text-align: center;
+  padding: 25px;
+  font-size: 14px;
+}
+
+footer i {
+  color: var(--color-primary);
+}
+
+/* ===================== LOGIN / REGISTER ===================== */
+.login-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 70vh;
+  padding: 40px;
+}
+
+.login-section fieldset {
+  border: 2px solid #ddd;
+  border-radius: 12px;
+  padding: 40px;
+  max-width: 450px;
+  width: 100%;
+  background-color: var(--color-white);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.login-section legend {
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--color-primary);
+  padding: 0 10px;
+}
+
+.login-section form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.login-section label {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--color-dark);
+}
+
+.login-section input {
+  width: 100%;
+  padding: 12px 15px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-family: var(--font-main);
+  font-size: 14px;
+  transition: border-color 0.3s ease;
+}
+
+.login-section input:focus {
+  outline: none;
+  border-color: var(--color-primary);
+}
+
+.login-section button[type="submit"] {
+  background-color: var(--color-primary);
+  color: var(--color-white);
+  border: none;
+  padding: 14px;
+  border-radius: 25px;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  margin-top: 10px;
+  transition:
+    background-color 0.3s ease,
+    transform 0.2s ease;
+}
+
+.login-section button[type="submit"]:hover {
+  background-color: #e65100;
+  transform: scale(1.02);
+}
+
+/* ===================== MEDIA QUERIES ===================== */
+@media (max-width: 768px) {
+  /* --- Navbar --- */
+  .nav-bar {
+    flex-wrap: wrap;
+    padding: 10px 15px;
+  }
+
+  .nav-bar__logo {
+    width: 120px;
+  }
+
+  /* Mostrar botón hamburguesa en móvil */
+  .nav-bar__toggle {
+    display: flex;
+  }
+
+  /* Menú oculto por defecto */
+  .nav-bar__links {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    width: 100%;
+    background-color: var(--color-white);
+    flex-direction: column;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease;
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+    z-index: 99;
+  }
+
+  /* Mostrar menú cuando checkbox está checked */
+  .nav-bar__checkbox:checked ~ .nav-bar__links {
+    max-height: 500px;
+    padding: 20px 0;
+  }
+
+  .nav-bar__list {
+    flex-direction: column;
+    gap: 0;
+    width: 100%;
+  }
+
+  .nav-bar__item {
+    font-size: 14px;
+    width: 100%;
+    text-align: center;
+    padding: 12px 0;
+    border-bottom: 1px solid #eee;
+  }
+
+  .nav-bar__item:last-child {
+    border-bottom: none;
+  }
+
+  .nav-bar__item a {
+    display: block;
+    padding: 8px 0;
+  }
+
+  .nav-bar__item.cta-btn {
+    background-color: transparent;
+    margin: 5px 0;
+  }
+
+  .nav-bar__item.cta-btn a {
+    background-color: var(--color-primary);
+    color: var(--color-white);
+    padding: 10px 20px;
+    border-radius: 15px;
+    display: inline-block;
+  }
+
+  .nav-bar__item.cta-btn a:hover {
+    background-color: #e65100;
+    color: var(--color-white);
+  }
+
+  /* --- Hero --- */
+  .hero {
+    flex-direction: column;
+    padding: 40px 20px;
+    min-height: auto;
+  }
+
+  .hero__presentation h1 {
+    font-size: 30px;
+  }
+
+  .hero__presentation p {
+    font-size: 16px;
+  }
+
+  .hero__img {
+    max-width: 300px;
+    margin-top: 20px;
+  }
+
+  /* --- Secciones: padding reducido --- */
+  .about,
+  .products,
+  .services,
+  .contact {
+    padding: 40px 20px;
+  }
+
+  /* --- Títulos h2 más chicos --- */
+  .about h2,
+  .products__header h2,
+  .services__header h2,
+  .contact h2 {
+    font-size: 26px;
+  }
+
+  /* --- Contacto: apilar form y mapa --- */
+  .contact__content {
+    flex-direction: column;
+  }
+
+  .contact fieldset {
+    max-width: 100%;
+  }
+
+  .contact__map iframe {
+    width: 100%;
+    height: 300px;
+  }
+}

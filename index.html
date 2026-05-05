@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="./css/styles.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet" />
+  <title>Patitas Felices-Petshop</title>
+</head>
+
+<body>
+  <header class="nav-bar">
+    <figure class="nav-bar__logo-container">
+      <img src="./assets/img/logo.png" alt="Logo de Patitas Felices" class="nav-bar__logo" />
+    </figure>
+    <input type="checkbox" id="menu-toggle" class="nav-bar__checkbox" />
+    <label for="menu-toggle" class="nav-bar__toggle">
+      <i class="fa-solid fa-bars"></i>
+    </label>
+    <nav class="nav-bar__links">
+      <ul class="nav-bar__list">
+        <li class="nav-bar__item"><a href="#home">Inicio</a></li>
+        <li class="nav-bar__item">
+          <a href="#about">Quienes Somos</a>
+        </li>
+        <li class="nav-bar__item">
+          <a href="#products">Productos</a>
+        </li>
+        <li class="nav-bar__item">
+          <a href="#services">Servicios</a>
+        </li>
+        <li class="nav-bar__item">
+          <a href="#contact">Contacto</a>
+        </li>
+        <li class="nav-bar__item cta-btn">
+          <a href="login.html">Iniciar Sesión</a>
+        </li>
+        <li class="nav-bar__item cta-btn">
+          <a href="register.html">Registrarse</a>
+        </li>
+      </ul>
+    </nav>
+  </header>
+  <section class="hero" id="home">
+    <article class="hero__presentation">
+      <h1>Tu familia con pelos SE LO MERECE</h1>
+      <p>Encuentra todo lo que tu mascota necesita en nuestra tienda</p>
+      <button class="hero__btn">Comprar ahora</button>
+    </article>
+    <figure class="hero__container">
+      <img src="./assets/img/Hero.png" alt="Logo de Patitas Felices" class="hero__img" />
+    </figure>
+  </section>
+  <main>
+    <section class="about" id="about">
+      <header>
+        <section class="about__header">
+          <h2>¿Quienes somos?</h2>
+          <p>
+            Patitas Felices es una tienda dedicada al bienestar y felicidad de
+            tu mascota. Nacimos del amor incondicional que sentimos por
+            nuestros compañeros peludos y queremos ofrecerte productos de
+            calidad que contribuyan a su salud, entretenimiento y comfort.
+            Creamos este espacio para acercarte todo lo que tu perro, gato o
+            pequeño animal necesita, desde alimentación balanceada y premios
+            sabrosos, hasta accesorios innovadores y productos de cuidado
+            diario.
+          </p>
+        </section>
+      </header>
+    </section>
+    <section class="products" id="products">
+      <section class="products__header">
+        <h2>Productos</h2>
+        <p>Encuentra todo lo que tu mascota necesita en nuestra tienda</p>
+      </section>
+      <div class="products__list">
+        <article class="product-card">
+          <figure>
+            <img src="./assets/img/productos/Alimento balanceado cachorros.png"
+              alt="Alimento balanceado Cachorros Felices" />
+          </figure>
+          <h3>Alimento balanceado Cachorros Felices</h3>
+          <p>
+            Alimento balanceado rico en nutrientes y vitaminas, ideal para el
+            crecimiento de tu cachorro
+          </p>
+          <span>precio: ARS$25.000,00</span>
+          <button>Agregar al carrito</button>
+        </article>
+        <article class="product-card">
+          <figure>
+            <img src="./assets/img/productos/bebedero antivuelco.jpg" alt="Bebedero Antivuelco" />
+          </figure>
+          <h3>Bebedero Antivuelco</h3>
+          <p>
+            Práctico bebedero con sistema antivuelco, ideal para evitar
+            derrames y mantener limpio el espacio de tu mascota
+          </p>
+          <span>precio: ARS$15.000,00</span>
+          <button>Agregar al carrito</button>
+        </article>
+        <article class="product-card">
+          <figure>
+            <img src="./assets/img/productos/pelota antiestress.jpg" alt="Pelota Antiestres para perros" />
+          </figure>
+          <h3>Pelota Antiestres para perros</h3>
+          <p>
+            Pelota antiestres, ideal para evitar el aburrimiento de tu perro
+          </p>
+          <span>precio: ARS$10.000,00</span>
+          <button>Agregar al carrito</button>
+        </article>
+        <article class="product-card">
+          <figure>
+            <img src="./assets/img/productos/Arena para gatos.jpg" alt="Arena para Gatos" />
+          </figure>
+          <h3>Arena para Gatos</h3>
+          <p>
+            Arena aglutinante de alto rendimiento, con control de olores y
+            textura suave para la comodidad de tu gato
+          </p>
+          <span>precio: ARS$20.000,00</span>
+          <button>Agregar al carrito</button>
+        </article>
+        <article class="product-card">
+          <figure>
+            <img src="./assets/img/productos/Collar Isabelino.jpg" alt="Collar Isabelino" />
+          </figure>
+          <h3>Collar Isabelino</h3>
+          <p>
+            Collar isabelino, ideal para evitar que tu mascota se lama las
+            heridas
+          </p>
+          <span>precio: ARS$5.000,00</span>
+          <button>Agregar al carrito</button>
+        </article>
+        <article class="product-card">
+          <figure>
+            <img src="./assets/img/productos/Transportadora de perros y gatos.jpg"
+              alt="Transportadora para perros y gatos" />
+          </figure>
+          <h3>Transportadora</h3>
+          <p>
+            Transportadora para perros y gatos, ideal para transportar a tu
+            mascota de forma segura
+          </p>
+          <span>precio: ARS$40.000,00</span>
+          <button>Agregar al carrito</button>
+        </article>
+        <article class="product-card">
+          <figure>
+            <img src="./assets/img/productos/rascador para gatos.jpg" alt="Rascador para Gatos" />
+          </figure>
+          <h3>Rascador para Gatos</h3>
+          <p>
+            Rascador para gatos, ideal para evitar que tu gato arañe los
+            muebles
+          </p>
+          <span>precio: ARS$20.000,00</span>
+          <button>Agregar al carrito</button>
+        </article>
+        <article class="product-card">
+          <figure>
+            <img src="./assets/img/productos/Juguete dispensador de comida.jpg" alt="" />
+          </figure>
+          <h3>Juguete dispensador de comida</h3>
+          <p>
+            Juguete dispensador de comida para perros y gatos, ideal para
+            evitar el aburrimiento de tu mascota
+          </p>
+          <span>precio: ARS$15.000,00</span>
+          <button>Agregar al carrito</button>
+        </article>
+        <article class="product-card">
+          <figure>
+            <img src="./assets/img/productos/Tunel de juego.jpg" alt="Tunel de juego para gatos" />
+          </figure>
+          <h3>Tunel de juego</h3>
+          <p>
+            Tunel de juego para gatos, ideal para evitar el aburrimiento de tu
+            gato
+          </p>
+          <span>precio: ARS$20.000,00</span>
+          <button>Agregar al carrito</button>
+        </article>
+        <article class="product-card">
+          <figure>
+            <img src="./assets/img/productos/arnes antitiron.jpg" alt="arnes antitiron" />
+          </figure>
+          <h3>arnes antitiron</h3>
+          <p>
+            Arnes antitiron, ideal para evitar tirones en el collar de tu
+            perro
+          </p>
+          <span>precio: ARS$25.000,00</span>
+          <button>Agregar al carrito</button>
+        </article>
+      </div>
+    </section>
+    <section class="services" id="services">
+      <section class="services__header">
+        <h2>servicios</h2>
+        <p>
+          Descubri los servicios que ofrecemos para el cuidado de tu mascota
+        </p>
+      </section>
+      <div class="services__list">
+        <article class="service-card">
+          <i class="fa-solid fa-scissors service-icon"></i>
+          <h3>Peluqueria</h3>
+          <p>Peluqueria profesional para perros y gatos</p>
+          <button class="cta-btn">Consultar</button>
+        </article>
+        <article class="service-card">
+          <i class="fa-solid fa-house service-icon"></i>
+          <h3>Guarderia</h3>
+          <p>Guarderia profesional para perros y gatos</p>
+          <button class="cta-btn">Consultar</button>
+        </article>
+        <article class="service-card">
+          <i class="fa-solid fa-graduation-cap service-icon"></i>
+          <h3>Adiestramiento</h3>
+          <p>Adiestramiento profesional para perros y gatos</p>
+          <button class="cta-btn">Consultar</button>
+        </article>
+      </div>
+    </section>
+    <section class="contact" id="contact">
+      <header class="contact__header">
+        <h2>Contacto</h2>
+        <p>¿Tenés dudas o consultas? ¡Estamos para ayudarte!</p>
+      </header>
+
+      <div class="contact__content">
+        <fieldset>
+          <legend>Formulario de contacto</legend>
+          <form action="#" method="POST">
+            <label for="name">Nombre</label>
+            <input type="text" id="name" name="name" />
+
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" />
+
+            <label for="message">Mensaje</label>
+            <textarea id="message" name="message"></textarea>
+
+            <button type="submit">Enviar</button>
+          </form>
+        </fieldset>
+
+        <!-- Usamos un 'article' o un 'aside' para el mapa, ya que es un bloque independiente de contenido -->
+        <article class="contact__map">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!3m2!1ses!2sar!4v1776655681016!5m2!1ses!2sar!6m8!1m7!1sU6-n_FgB-4XIOfNpWEggJQ!2m2!1d-31.41494699732933!2d-64.1606025512869!3f182.9941242963552!4f-6.573949839440502!5f0.7820865974627469"
+            width="600" height="450" style="border: 0" allowfullscreen="" loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </article>
+    </section>
+  </main>
+  <footer>
+    <p>
+      Hecho con <i class="fa-solid fa-heart"></i> para Patitas Felices | 2026
+    </p>
+  </footer>
+</body>
+
+</html>
